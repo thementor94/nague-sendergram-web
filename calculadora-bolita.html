@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calculadora de Candados, Parlets y Premios de Bolita Cubana (Lotería de Florida)</title>
+  <meta name="description" content="Calculadora online gratuita de bolita cubana y Lotería de Florida: saca al instante cuántas combinaciones lleva un candado de 3 a 10 números y cuánto pagan fijos, corridos, centenas y parlets." />
+  <meta name="keywords" content="calculadora de parlets, calculadora de candados bolita, cuanto cuesta un candado de 4 numeros, cuanto cuesta un candado de 5 numeros, como se paga la bolita cubana, loteria de florida pagos, app para listeros" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://thementor94.github.io/nague-sendergram-web/calculadora-bolita.html" />
+  <link rel="icon" type="image/png" href="assets/nague_icon.png" />
+
+  <!-- Open Graph / WhatsApp / Telegram -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_CU" />
+  <meta property="og:site_name" content="Nague &amp; Sendergram Suite" />
+  <meta property="og:title" content="Calculadora de Candados y Premios — Bolita Cubana &amp; Florida" />
+  <meta property="og:description" content="Calcula combinaciones exactas de candados, costo total y premios de fijo, corrido, centena y parlet en 1 segundo." />
+  <meta property="og:url" content="https://thementor94.github.io/nague-sendergram-web/calculadora-bolita.html" />
+  <meta property="og:image" content="https://thementor94.github.io/nague-sendergram-web/assets/og_banner_1200x630.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400..600,0..1,0&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/tailwind.min.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "Calculadora de Candados y Parlets — Nague Suite",
+        "url": "https://thementor94.github.io/nague-sendergram-web/calculadora-bolita.html",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "All",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Cuántos parlets tiene un candado en la bolita cubana?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Un candado de 3 números tiene 3 parlets; de 4 números tiene 6 parlets; de 5 números tiene 10 parlets; de 6 números tiene 15 parlets; de 7 números tiene 21 parlets; y de 8 números tiene 28 parlets, aplicando la fórmula n*(n-1)/2."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Qué pasa si salen los 3 números de un candado en un tiro de Florida?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Si en un mismo sorteo de la Lotería de Florida (Fijo, primer Corrido y segundo Corrido) salen 3 números distintos incluidos dentro de tu candado, aciertas 3 parlets simultáneamente (Fijo+Corrido 1, Fijo+Corrido 2 y Corrido 1+Corrido 2), cobrando el triple del premio de un parlet individual."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body class="bg-background font-body-md text-on-surface antialiased">
+  <!-- Header -->
+  <header class="fixed top-0 left-0 w-full z-50 bg-surface/90 backdrop-blur-xl border-b border-outline-variant/25 shadow-[0_1px_8px_rgba(0,0,0,0.04)]">
+    <div class="h-16 md:h-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 flex items-center justify-between gap-4">
+      <a class="flex items-center gap-2.5 shrink-0 group" href="index.html">
+        <img alt="Nague &amp; Sendergram" class="w-9 h-9 rounded-lg object-cover shadow-sm border border-outline-variant/30" src="assets/nague_icon.png" />
+        <div class="flex items-center gap-2">
+          <span class="text-base sm:text-lg font-bold text-on-surface tracking-tight whitespace-nowrap">Nague &amp; Sendergram</span>
+          <span class="hidden sm:inline-flex px-2 py-0.5 rounded-full bg-surface-container-high text-primary text-[11px] font-semibold border border-outline-variant/40">Bolita Pro</span>
+        </div>
+      </a>
+      <nav class="hidden lg:flex items-center gap-5 xl:gap-6">
+        <a class="text-sm font-medium text-on-surface-variant hover:text-primary transition-colors py-2" href="index.html">Inicio</a>
+        <a class="text-sm font-medium text-on-surface-variant hover:text-primary transition-colors py-2" href="charada-cubana.html">Charada 1-100</a>
+        <a class="text-sm font-semibold text-primary transition-colors py-2" href="calculadora-bolita.html" aria-current="page">Calculadora</a>
+        <a class="text-sm font-medium text-on-surface-variant hover:text-primary transition-colors py-2" href="index.html#nague-pos">Nague APK</a>
+        <a class="text-sm font-medium text-on-surface-variant hover:text-primary transition-colors py-2" href="index.html#sendergram-hub">Sendergram</a>
+        <a class="text-sm font-medium text-on-surface-variant hover:text-primary transition-colors py-2" href="ayuda.html">Ayuda</a>
+      </nav>
+      <div class="flex items-center gap-2 shrink-0">
+        <a class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-[#0088cc] text-on-primary text-xs font-semibold hover:brightness-105 transition-all shadow-sm" href="https://t.me" target="_blank" rel="noopener noreferrer">
+          <span class="material-symbols-outlined text-[16px]">send</span><span>Telegram</span>
+        </a>
+        <a class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-[#25D366] text-on-primary text-xs font-semibold hover:brightness-105 transition-all shadow-sm" href="https://whatsapp.com" target="_blank" rel="noopener noreferrer">
+          <span class="material-symbols-outlined text-[16px]">chat</span><span>WhatsApp</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="w-full pt-24 pb-16 px-4 sm:px-6 lg:px-10 max-w-7xl mx-auto">
+    <!-- Hero -->
+    <section class="text-center max-w-3xl mx-auto mb-10">
+      <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-surface-container-high text-primary text-xs font-semibold border border-outline-variant/40 mb-4">
+        <span class="material-symbols-outlined text-[16px]">calculate</span> Herramienta Gratuita para Listeros, Banqueros y Jugadores
+      </div>
+      <h1 class="text-3xl sm:text-5xl font-extrabold text-on-surface tracking-tight mb-4">
+        Calculadora de Candados, Parlets y Pagos de Florida
+      </h1>
+      <p class="text-base sm:text-lg text-on-surface-variant leading-relaxed">
+        Saca cuentas exactas al segundo sin errores: combinaciones de candados, costo total de lista y simulación de premios según la tabla de pago de tu banca.
+      </p>
+    </section>
+
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-12">
+      <!-- Tool 1: Candado Calculator -->
+      <section class="bg-surface-container-lowest p-6 sm:p-8 rounded-2xl border border-outline-variant/40 shadow-sm flex flex-col justify-between">
+        <div>
+          <div class="flex items-center gap-2.5 mb-4">
+            <div class="w-10 h-10 rounded-xl bg-primary-container text-on-primary flex items-center justify-center">
+              <span class="material-symbols-outlined">lock</span>
+            </div>
+            <div>
+              <h2 class="text-xl font-bold text-on-surface">1. Calculadora de Candados</h2>
+              <p class="text-xs text-outline">Desglose automático de parejas n(n−1)/2</p>
+            </div>
+          </div>
+
+          <div class="space-y-4">
+            <div>
+              <label class="block text-xs font-semibold uppercase tracking-wider text-on-surface-variant mb-1.5" for="candado-nums">
+                Números del candado (separados por espacio o coma)
+              </label>
+              <input id="candado-nums" type="text" value="08, 15, 36, 70" placeholder="Ej: 08 15 36 70 89" class="w-full px-4 h-12 rounded-xl bg-surface-container-low border border-outline-variant/60 text-on-surface font-semibold focus:border-primary-container focus:bg-white focus:outline-none" />
+            </div>
+
+            <div class="grid grid-cols-2 gap-3">
+              <div>
+                <label class="block text-xs font-semibold uppercase tracking-wider text-on-surface-variant mb-1.5" for="candado-bet">
+                  Monto por Parlet ($)
+                </label>
+                <input id="candado-bet" type="number" min="1" step="1" value="10" class="w-full px-4 h-11 rounded-xl bg-surface-container-low border border-outline-variant/60 text-on-surface font-semibold focus:border-primary-container focus:outline-none" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold uppercase tracking-wider text-on-surface-variant mb-1.5" for="candado-mult">
+                  Pago del Parlet (x1)
+                </label>
+                <input id="candado-mult" type="number" min="100" step="50" value="1000" class="w-full px-4 h-11 rounded-xl bg-surface-container-low border border-outline-variant/60 text-on-surface font-semibold focus:border-primary-container focus:outline-none" />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-3 gap-3 pt-2">
+              <div class="p-3.5 rounded-xl bg-surface-container-low text-center">
+                <div class="text-xs text-outline font-medium">Parlets</div>
+                <div id="candado-count" class="text-2xl font-extrabold text-primary mt-0.5">6</div>
+              </div>
+              <div class="p-3.5 rounded-xl bg-surface-container-low text-center">
+                <div class="text-xs text-outline font-medium">Costo Total</div>
+                <div id="candado-cost" class="text-2xl font-extrabold text-on-surface mt-0.5">$60</div>
+              </div>
+              <div class="p-3.5 rounded-xl bg-[#9df4c9]/35 text-center border border-[#006142]/20">
+                <div class="text-xs text-[#00472f] font-semibold">1 Parlet Paga</div>
+                <div id="candado-win1" class="text-2xl font-extrabold text-[#00472f] mt-0.5">$10,000</div>
+              </div>
+            </div>
+
+            <div>
+              <div class="text-xs font-semibold text-outline mb-2">Combinaciones generadas:</div>
+              <div id="candado-pairs" class="flex flex-wrap gap-1.5 max-h-36 overflow-y-auto p-3 rounded-xl bg-surface-container-low border border-outline-variant/30 text-xs font-mono"></div>
+            </div>
+          </div>
+        </div>
+        <p id="candado-triple-note" class="text-xs text-on-surface-variant mt-4 pt-3 border-t border-outline-variant/30"></p>
+      </section>
+
+      <!-- Tool 2: Simulador Fijo / Corrido / Centena -->
+      <section class="bg-surface-container-lowest p-6 sm:p-8 rounded-2xl border border-outline-variant/40 shadow-sm flex flex-col justify-between">
+        <div>
+          <div class="flex items-center gap-2.5 mb-4">
+            <div class="w-10 h-10 rounded-xl bg-secondary text-on-secondary flex items-center justify-center">
+              <span class="material-symbols-outlined">payments</span>
+            </div>
+            <div>
+              <h2 class="text-xl font-bold text-on-surface">2. Simulador de Premios (Florida)</h2>
+              <p class="text-xs text-outline">Personaliza la tabla de pago de tu banca</p>
+            </div>
+          </div>
+
+          <div class="space-y-3.5">
+            <div class="grid grid-cols-3 gap-2 text-xs font-semibold text-outline uppercase px-1">
+              <span>Modalidad</span>
+              <span>Jugada ($)</span>
+              <span>Pago (x1) → Premio</span>
+            </div>
+
+            <!-- Fijo -->
+            <div class="grid grid-cols-3 gap-2.5 items-center bg-surface-container-low p-3 rounded-xl">
+              <div class="font-bold text-on-surface text-sm">Fijo</div>
+              <input id="bet-fijo" type="number" min="0" value="20" class="px-3 h-10 rounded-lg bg-white border border-outline-variant/60 text-sm font-semibold" />
+              <div class="flex items-center gap-1.5">
+                <input id="mult-fijo" type="number" min="1" value="75" class="w-16 px-2 h-10 rounded-lg bg-white border border-outline-variant/60 text-xs font-semibold" />
+                <span id="out-fijo" class="font-extrabold text-primary text-sm truncate">$1,500</span>
+              </div>
+            </div>
+
+            <!-- Corrido -->
+            <div class="grid grid-cols-3 gap-2.5 items-center bg-surface-container-low p-3 rounded-xl">
+              <div class="font-bold text-on-surface text-sm">Corrido</div>
+              <input id="bet-corrido" type="number" min="0" value="20" class="px-3 h-10 rounded-lg bg-white border border-outline-variant/60 text-sm font-semibold" />
+              <div class="flex items-center gap-1.5">
+                <input id="mult-corrido" type="number" min="1" value="25" class="w-16 px-2 h-10 rounded-lg bg-white border border-outline-variant/60 text-xs font-semibold" />
+                <span id="out-corrido" class="font-extrabold text-primary text-sm truncate">$500</span>
+              </div>
+            </div>
+
+            <!-- Centena -->
+            <div class="grid grid-cols-3 gap-2.5 items-center bg-surface-container-low p-3 rounded-xl">
+              <div class="font-bold text-on-surface text-sm">Centena</div>
+              <input id="bet-centena" type="number" min="0" value="10" class="px-3 h-10 rounded-lg bg-white border border-outline-variant/60 text-sm font-semibold" />
+              <div class="flex items-center gap-1.5">
+                <input id="mult-centena" type="number" min="1" value="400" class="w-16 px-2 h-10 rounded-lg bg-white border border-outline-variant/60 text-xs font-semibold" />
+                <span id="out-centena" class="font-extrabold text-primary text-sm truncate">$4,000</span>
+              </div>
+            </div>
+
+            <!-- Total Box -->
+            <div class="mt-4 p-4 rounded-xl bg-inverse-surface text-inverse-on-surface flex items-center justify-between">
+              <div>
+                <div class="text-xs opacity-80">Si aciertas Fijo + Centena en el tiro:</div>
+                <div id="total-ticket-cost" class="text-xs text-[#9df4c9] font-semibold mt-0.5">Costo boleta: $50</div>
+              </div>
+              <div id="total-win-combo" class="text-2xl font-extrabold text-[#9df4c9]">$5,500</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-5 pt-4 border-t border-outline-variant/30 flex flex-wrap items-center justify-between gap-2 text-xs">
+          <span class="text-on-surface-variant">¿Buscas el número de un sueño?</span>
+          <a href="charada-cubana.html" class="text-primary font-bold hover:underline">Ir a la Charada Cubana 1-100 →</a>
+        </div>
+      </section>
+    </div>
+
+    <!-- CTA Apps -->
+    <section class="rounded-2xl bg-gradient-to-r from-[#003594] to-[#076396] text-white p-6 sm:p-9 shadow-md flex flex-col lg:flex-row items-center justify-between gap-6 mb-12">
+      <div class="space-y-1.5 text-center lg:text-left">
+        <div class="text-xs uppercase tracking-wider font-bold text-[#9df4c9]">Automatiza tu Operación Completa</div>
+        <h2 class="text-2xl font-bold">En Nague POS y Sendergram no tienes que calcular nada a mano</h2>
+        <p class="text-sm text-white/85 max-w-2xl">Apunta candados de cualquier tamaño en 2 toques, controla topes por bola antes del cierre de Florida y liquida docenas de listas de WhatsApp en 1 segundo.</p>
+      </div>
+      <div class="flex flex-wrap justify-center gap-3 shrink-0">
+        <a data-download="nague" href="index.html#nague-pos" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-white text-[#003594] font-bold text-sm shadow hover:bg-slate-100 transition-all">
+          <span class="material-symbols-outlined text-[18px]">download</span> Nague.apk (Listeros)
+        </a>
+        <a data-download="sendergram" href="index.html#sendergram-hub" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-[#006142] text-white font-bold text-sm shadow hover:brightness-110 transition-all">
+          <span class="material-symbols-outlined text-[18px]">system_update</span> Sendergram.apk (Banca)
+        </a>
+      </div>
+    </section>
+
+    <!-- Tabla Referencia Rápida SEO -->
+    <section class="bg-surface-container-lowest rounded-2xl border border-outline-variant/40 p-6 sm:p-8">
+      <h2 class="text-xl font-bold text-on-surface mb-4">Tabla de Combinaciones de Candados en la Bolita Cubana</h2>
+      <div class="overflow-x-auto">
+        <table class="w-full text-left text-sm border-collapse">
+          <thead>
+            <tr class="border-b border-outline-variant/40 text-outline text-xs uppercase">
+              <th class="py-2.5 pr-4">Cantidad de Números</th>
+              <th class="py-2.5 px-4">Parlets Resultantes</th>
+              <th class="py-2.5 px-4">Costo a $5 c/u</th>
+              <th class="py-2.5 pl-4">Costo a $10 c/u</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-outline-variant/25 font-medium">
+            <tr><td class="py-2.5 pr-4">Candado de 3 números</td><td class="py-2.5 px-4 font-bold text-primary">3 parlets</td><td class="py-2.5 px-4">$15</td><td class="py-2.5 pl-4">$30</td></tr>
+            <tr><td class="py-2.5 pr-4">Candado de 4 números</td><td class="py-2.5 px-4 font-bold text-primary">6 parlets</td><td class="py-2.5 px-4">$30</td><td class="py-2.5 pl-4">$60</td></tr>
+            <tr><td class="py-2.5 pr-4">Candado de 5 números</td><td class="py-2.5 px-4 font-bold text-primary">10 parlets</td><td class="py-2.5 px-4">$50</td><td class="py-2.5 pl-4">$100</td></tr>
+            <tr><td class="py-2.5 pr-4">Candado de 6 números</td><td class="py-2.5 px-4 font-bold text-primary">15 parlets</td><td class="py-2.5 px-4">$75</td><td class="py-2.5 pl-4">$150</td></tr>
+            <tr><td class="py-2.5 pr-4">Candado de 7 números</td><td class="py-2.5 px-4 font-bold text-primary">21 parlets</td><td class="py-2.5 px-4">$105</td><td class="py-2.5 pl-4">$210</td></tr>
+            <tr><td class="py-2.5 pr-4">Candado de 8 números</td><td class="py-2.5 px-4 font-bold text-primary">28 parlets</td><td class="py-2.5 px-4">$140</td><td class="py-2.5 pl-4">$280</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="w-full bg-surface-container-low border-t border-outline-variant/30 py-10 mt-12">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10 flex flex-col md:flex-row justify-between items-center gap-6">
+      <div class="flex items-center gap-2.5">
+        <img src="assets/nague_icon.png" alt="Nague Suite" class="w-7 h-7 rounded-md" />
+        <span class="font-bold text-on-surface">Nague &amp; Sendergram Suite</span>
+      </div>
+      <div class="flex flex-wrap justify-center gap-5 text-sm text-on-surface-variant">
+        <a href="index.html" class="hover:text-primary">Inicio</a>
+        <a href="charada-cubana.html" class="hover:text-primary">Charada Cubana</a>
+        <a href="calculadora-bolita.html" class="text-primary font-semibold">Calculadora de Parlets</a>
+        <a href="ayuda.html" class="hover:text-primary">Centro de Ayuda</a>
+        <a href="privacidad.html" class="hover:text-primary">Privacidad</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const fmt = (n) => "$" + Math.round(n).toLocaleString("en-US");
+
+    function updateCandado() {
+      const raw = document.getElementById("candado-nums").value;
+      const tokens = Array.from(new Set(
+        raw.split(/[\s,;-]+/)
+          .map((s) => s.trim())
+          .filter((s) => /^\d{1,3}$/.test(s))
+          .map((s) => (s === "100" ? "00" : s.slice(-2).padStart(2, "0")))
+      )).slice(0, 12);
+
+      const bet = Math.max(0, parseFloat(document.getElementById("candado-bet").value) || 0);
+      const mult = Math.max(0, parseFloat(document.getElementById("candado-mult").value) || 0);
+
+      const pairs = [];
+      for (let i = 0; i < tokens.length; i++) {
+        for (let j = i + 1; j < tokens.length; j++) {
+          pairs.push(`${tokens[i]}-${tokens[j]}`);
+        }
+      }
+
+      document.getElementById("candado-count").textContent = pairs.length;
+      document.getElementById("candado-cost").textContent = fmt(pairs.length * bet);
+      document.getElementById("candado-win1").textContent = fmt(bet * mult);
+      document.getElementById("candado-pairs").innerHTML = pairs.length
+        ? pairs.map((p) => `<span class="px-2 py-1 rounded bg-white border border-outline-variant/40 text-on-surface font-semibold">${p}</span>`).join("")
+        : `<span class="text-outline italic">Ingresa al menos 2 números distintos (00 al 99).</span>`;
+      document.getElementById("candado-triple-note").innerHTML =
+        tokens.length >= 3
+          ? `💡 Si salen <strong>3 números</strong> de tu candado en el tiro de Florida (Fijo + ambos Corridos), cobras <strong>3 parlets = ${fmt(bet * mult * 3)}</strong>.`
+          : "💡 Agrega 3 o más números para armar un candado completo.";
+    }
+
+    function updateSim() {
+      const bf = Math.max(0, parseFloat(document.getElementById("bet-fijo").value) || 0);
+      const mf = Math.max(0, parseFloat(document.getElementById("mult-fijo").value) || 0);
+      const bc = Math.max(0, parseFloat(document.getElementById("bet-corrido").value) || 0);
+      const mc = Math.max(0, parseFloat(document.getElementById("mult-corrido").value) || 0);
+      const bce = Math.max(0, parseFloat(document.getElementById("bet-centena").value) || 0);
+      const mce = Math.max(0, parseFloat(document.getElementById("mult-centena").value) || 0);
+
+      document.getElementById("out-fijo").textContent = fmt(bf * mf);
+      document.getElementById("out-corrido").textContent = fmt(bc * mc);
+      document.getElementById("out-centena").textContent = fmt(bce * mce);
+      document.getElementById("total-ticket-cost").textContent = `Costo boleta: ${fmt(bf + bc + bce)}`;
+      document.getElementById("total-win-combo").textContent = fmt(bf * mf + bce * mce);
+    }
+
+    ["candado-nums", "candado-bet", "candado-mult"].forEach((id) =>
+      document.getElementById(id).addEventListener("input", updateCandado)
+    );
+    ["bet-fijo", "mult-fijo", "bet-corrido", "mult-corrido", "bet-centena", "mult-centena"].forEach((id) =>
+      document.getElementById(id).addEventListener("input", updateSim)
+    );
+
+    updateCandado();
+    updateSim();
+  </script>
+  <script src="js/site-config.js"></script>
+</body>
+</html>
