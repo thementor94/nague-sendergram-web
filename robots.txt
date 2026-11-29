@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /admin.html
+
+Sitemap: https://thementor94.github.io/nague-sendergram-web/sitemap.xml
